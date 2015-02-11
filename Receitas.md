@@ -50,6 +50,8 @@ O default será "Total arrecadado".
 
 O endpoint que será utilizado é o para retornar [Time Series](https://github.com/okfn-brasil/gastos_abertos/wiki/API#revenues-time-series-information).
 
+Deverá existir um destaque visual do ano que está selecionado na caixa de opção, por exemplo, colocar em negrito na legenda do eixo horizontal o ano.
+
 # Tabela com dados da receita no ano
 
 Tabela paginada utilizando Data Tables exibindo todos os valores do ano selecionado. Existirá opção de download de um csv. O endpoint utilizado para essa tabela é o [List Revenues](https://github.com/okfn-brasil/gastos_abertos/wiki/API#list-revenues).

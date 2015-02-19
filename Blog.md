@@ -14,4 +14,4 @@
 
 1. Arquitetura por trás do Projeto (API, Site Estático, Componenetes JS).
 1. Análise dos dados da Receita e construção de uma API.
-1. Análisde dos dados de Planejamento.
+1. Análise dos dados de Planejamento.

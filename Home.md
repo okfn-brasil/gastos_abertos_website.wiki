@@ -5,6 +5,6 @@ Repositório do website do projeto Gastos Abertos em http://gastosabertos.org.
 
 # Áreas do site
 
-* [Home](Página principal) 
+* [Página principal](Home) 
 * [Receitas](Receitas)
 * [Planejamento](Planejamento) (PLOA e LOA)

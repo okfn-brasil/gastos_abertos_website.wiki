@@ -8,7 +8,7 @@
 
 #### Documentação para desenvolvedores poderem contribuir ao projeto
 
-1. Como extender a API para outras cidades. Carlos começou um esboço [aqui](https://gist.github.com/everton137/3893d1e45818a017e1fc)
+1. Como estender a API para outras cidades. Carlos começou um esboço [aqui](https://gist.github.com/everton137/3893d1e45818a017e1fc)
 
 #### Documentação para desenvolvedores
 
